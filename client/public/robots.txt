@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://credible.co.nz/sitemap.xml
